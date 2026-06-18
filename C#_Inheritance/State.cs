@@ -4,7 +4,7 @@ using System.Text;
 
 namespace C__Inheritance
 {
-    internal class State
+    internal abstract class State
     {
         protected string _leader;
         protected string _name;
